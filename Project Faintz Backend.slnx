@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ProjectFaintzBot/ProjectFaintzBot.csproj" />
+  <Project Path="Project Faintz Backend.csproj" />
+</Solution>
